@@ -9,3 +9,5 @@ A 2D HTML5 Canvas boil-driven strategy game set in observatory dome balconies.
 - **6 Progressive Levels**: Complete all elevation steps before the timer runs out.
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
