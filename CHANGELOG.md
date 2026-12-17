@@ -2,3 +2,4 @@
 ## v1.0.0
 - Initial 6-level release with HTML5 Canvas & simple English UI.
 - Verified level progression and instant restart (6).
+- Refinement pass #8: improved responsiveness and visual feedback.
