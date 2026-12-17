@@ -16,7 +16,7 @@ export const LEVEL_CONFIGS = {
     penumbraEnabled: false,
     penumbraSpeed: 0,
     noiseRate: 25,
-    timeLimit: 40,
+    timeLimit: 120,
   },
   2: {
     name: 'Level 2: Split-Lane Balconies',
@@ -26,7 +26,7 @@ export const LEVEL_CONFIGS = {
     penumbraEnabled: true,
     penumbraSpeed: 70,
     noiseRate: 48,
-    timeLimit: 50,
+    timeLimit: 120,
   },
   3: {
     name: 'Level 3: Penumbra Drift',
@@ -36,7 +36,7 @@ export const LEVEL_CONFIGS = {
     penumbraEnabled: true,
     penumbraSpeed: 95,
     noiseRate: 58,
-    timeLimit: 50,
+    timeLimit: 120,
   },
   4: {
     name: 'Level 4: Twin Sentry Walk',
@@ -46,7 +46,7 @@ export const LEVEL_CONFIGS = {
     penumbraEnabled: true,
     penumbraSpeed: 110,
     noiseRate: 65,
-    timeLimit: 55,
+    timeLimit: 120,
   },
   5: {
     name: 'Level 5: Triple-Shaft Dome',
@@ -56,7 +56,7 @@ export const LEVEL_CONFIGS = {
     penumbraEnabled: true,
     penumbraSpeed: 120,
     noiseRate: 70,
-    timeLimit: 65,
+    timeLimit: 120,
   },
   6: {
     name: 'Level 6: Total Eclipse',
@@ -66,6 +66,6 @@ export const LEVEL_CONFIGS = {
     penumbraEnabled: true,
     penumbraSpeed: 145,
     noiseRate: 82,
-    timeLimit: 65,
+    timeLimit: 120,
   },
 };
