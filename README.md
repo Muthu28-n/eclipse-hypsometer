@@ -13,3 +13,5 @@ A 2D HTML5 Canvas boil-driven strategy game set in observatory dome balconies.
 - Verified 60fps requestAnimationFrame loop.
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
