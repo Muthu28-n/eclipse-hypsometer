@@ -5,3 +5,4 @@
 - Refinement pass #8: improved responsiveness and visual feedback.
 - Verified level progression and instant restart (12).
 - Refinement pass #14: improved responsiveness and visual feedback.
+- Verified level progression and instant restart (18).
