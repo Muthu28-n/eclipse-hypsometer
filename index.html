@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1302: Eclipse Hypsometer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="top-bar">
+      <div class="brand">
+        <span class="badge">G1302</span>
+        <h1>Eclipse Hypsometer</h1>
+      </div>
+      <div class="quick-actions">
+        <select id="level-select" aria-label="Select Level">
+          <option value="1">Level 1: Observatory Tutorial</option>
+          <option value="2">Level 2: Split-Lane Balconies</option>
+          <option value="3">Level 3: Penumbra Drift</option>
+          <option value="4">Level 4: Twin Sentry Walk</option>
+          <option value="5">Level 5: Triple-Shaft Dome</option>
+          <option value="6">Level 6: Total Eclipse</option>
+        </select>
+        <button id="btn-help" type="button">How to Play</button>
+        <button id="btn-restart" type="button">Restart (R)</button>
+      </div>
+    </header>
+    <main id="canvas-wrap">
+      <canvas id="game-canvas" width="960" height="600"></canvas>
+    </main>
+    <footer id="controls-bar">
+      <span><strong>Select Shaft:</strong> Click or <code>1/2/3</code> / <code>Tab</code></span>
+      <span><strong>Adjust Elevation:</strong> Drag or <code>W/S</code> / <code>&uarr;/&darr;</code></span>
+      <span><strong>Tip:</strong> Adjust inside the dark Penumbra to stay quiet!</span>
+      <span><strong>Restart:</strong> <code>R</code></span>
+    </footer>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
