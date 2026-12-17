@@ -10,6 +10,14 @@ export function renderGame(ctx, state) {
   ctx.fillStyle = '#0d0a1a';
   ctx.fillRect(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT);
 
+  // Subtle starlight dots in observatory sky
+  ctx.fillStyle = 'rgba(250, 247, 255, 0.22)';
+  for (let i = 0; i < 24; i++) {
+    const sx = ((i * 173) % (CANVAS_WIDTH - 40)) + 20;
+    const sy = ((i * 97) % 240) + 90;
+    ctx.fillRect(sx, sy, 2, 2);
+  }
+
   // Central walkway
   ctx.fillStyle = 'rgba(186, 148, 255, 0.08)';
   ctx.fillRect(40, 305, CANVAS_WIDTH - 80, 50);
